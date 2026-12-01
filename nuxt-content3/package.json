@@ -10,12 +10,12 @@
     "start": "nuxt preview"
   },
   "dependencies": {
-    "@nuxt/content": "3.16.2",
+    "@nuxt/content": "3.17.0",
     "@nuxt/eslint": "1.17.0",
-    "better-sqlite3": "13.0.3",
-    "nuxt": "4.6.4",
-    "typescript": "6.0.3",
-    "vue": "3.5.44"
+    "better-sqlite3": "13.2.0",
+    "nuxt": "4.7.0",
+    "typescript": "7.0.2",
+    "vue": "3.5.46"
   },
   "packageManager": "pnpm@12.18.0"
 }
