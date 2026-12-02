@@ -14,6 +14,9 @@ updates:
       all:
         patterns:
           - "*"
+    ignore:
+      - dependency-name: "typescript"
+        versions: [">= 7.0.0"]
   - package-ecosystem: "npm"
     directory: "/nuxt-api"
     schedule:
@@ -25,6 +28,9 @@ updates:
       all:
         patterns:
           - "*"
+    ignore:
+      - dependency-name: "typescript"
+        versions: [">= 7.0.0"]
   - package-ecosystem: "npm"
     directory: "/nuxt-bootstrap"
     schedule:
@@ -36,6 +42,9 @@ updates:
       all:
         patterns:
           - "*"
+    ignore:
+      - dependency-name: "typescript"
+        versions: [">= 7.0.0"]
   - package-ecosystem: "npm"
     directory: "/nuxt-charts"
     schedule:
@@ -47,6 +56,9 @@ updates:
       all:
         patterns:
           - "*"
+    ignore:
+      - dependency-name: "typescript"
+        versions: [">= 7.0.0"]
   - package-ecosystem: "npm"
     directory: "/nuxt-content"
     schedule:
@@ -58,6 +70,9 @@ updates:
       all:
         patterns:
           - "*"
+    ignore:
+      - dependency-name: "typescript"
+        versions: [">= 7.0.0"]
   - package-ecosystem: "npm"
     directory: "/nuxt-content3"
     schedule:
@@ -69,6 +84,9 @@ updates:
       all:
         patterns:
           - "*"
+    ignore:
+      - dependency-name: "typescript"
+        versions: [">= 7.0.0"]
   - package-ecosystem: "npm"
     directory: "/nuxt-dx"
     schedule:
@@ -80,6 +98,9 @@ updates:
       all:
         patterns:
           - "*"
+    ignore:
+      - dependency-name: "typescript"
+        versions: [">= 7.0.0"]
   - package-ecosystem: "npm"
     directory: "/nuxt-fa"
     schedule:
@@ -91,6 +112,9 @@ updates:
       all:
         patterns:
           - "*"
+    ignore:
+      - dependency-name: "typescript"
+        versions: [">= 7.0.0"]
   - package-ecosystem: "npm"
     directory: "/nuxt-fonts"
     schedule:
@@ -102,6 +126,9 @@ updates:
       all:
         patterns:
           - "*"
+    ignore:
+      - dependency-name: "typescript"
+        versions: [">= 7.0.0"]
   - package-ecosystem: "npm"
     directory: "/nuxt-fonts-g"
     schedule:
@@ -113,6 +140,9 @@ updates:
       all:
         patterns:
           - "*"
+    ignore:
+      - dependency-name: "typescript"
+        versions: [">= 7.0.0"]
   - package-ecosystem: "npm"
     directory: "/nuxt-formkit"
     schedule:
@@ -124,6 +154,9 @@ updates:
       all:
         patterns:
           - "*"
+    ignore:
+      - dependency-name: "typescript"
+        versions: [">= 7.0.0"]
   - package-ecosystem: "npm"
     directory: "/nuxt-icones"
     schedule:
@@ -135,6 +168,9 @@ updates:
       all:
         patterns:
           - "*"
+    ignore:
+      - dependency-name: "typescript"
+        versions: [">= 7.0.0"]
   - package-ecosystem: "npm"
     directory: "/nuxt-image"
     schedule:
@@ -146,6 +182,9 @@ updates:
       all:
         patterns:
           - "*"
+    ignore:
+      - dependency-name: "typescript"
+        versions: [">= 7.0.0"]
   - package-ecosystem: "npm"
     directory: "/nuxt-layouts"
     schedule:
@@ -157,6 +196,9 @@ updates:
       all:
         patterns:
           - "*"
+    ignore:
+      - dependency-name: "typescript"
+        versions: [">= 7.0.0"]
   - package-ecosystem: "npm"
     directory: "/nuxt-middleware"
     schedule:
@@ -168,6 +210,9 @@ updates:
       all:
         patterns:
           - "*"
+    ignore:
+      - dependency-name: "typescript"
+        versions: [">= 7.0.0"]
   - package-ecosystem: "npm"
     directory: "/nuxt-minimal"
     schedule:
@@ -179,6 +224,9 @@ updates:
       all:
         patterns:
           - "*"
+    ignore:
+      - dependency-name: "typescript"
+        versions: [">= 7.0.0"]
   - package-ecosystem: "npm"
     directory: "/nuxt-neon"
     schedule:
@@ -190,6 +238,9 @@ updates:
       all:
         patterns:
           - "*"
+    ignore:
+      - dependency-name: "typescript"
+        versions: [">= 7.0.0"]
   - package-ecosystem: "npm"
     directory: "/nuxt-neon-m"
     schedule:
@@ -201,6 +252,9 @@ updates:
       all:
         patterns:
           - "*"
+    ignore:
+      - dependency-name: "typescript"
+        versions: [">= 7.0.0"]
   - package-ecosystem: "npm"
     directory: "/nuxt-openprops"
     schedule:
@@ -212,6 +266,9 @@ updates:
       all:
         patterns:
           - "*"
+    ignore:
+      - dependency-name: "typescript"
+        versions: [">= 7.0.0"]
   - package-ecosystem: "npm"
     directory: "/nuxt-pages"
     schedule:
@@ -223,6 +280,9 @@ updates:
       all:
         patterns:
           - "*"
+    ignore:
+      - dependency-name: "typescript"
+        versions: [">= 7.0.0"]
   - package-ecosystem: "npm"
     directory: "/nuxt-pinia"
     schedule:
@@ -234,6 +294,9 @@ updates:
       all:
         patterns:
           - "*"
+    ignore:
+      - dependency-name: "typescript"
+        versions: [">= 7.0.0"]
   - package-ecosystem: "npm"
     directory: "/nuxt-plugins"
     schedule:
@@ -245,6 +308,9 @@ updates:
       all:
         patterns:
           - "*"
+    ignore:
+      - dependency-name: "typescript"
+        versions: [">= 7.0.0"]
   - package-ecosystem: "npm"
     directory: "/nuxt-simple"
     schedule:
@@ -256,6 +322,9 @@ updates:
       all:
         patterns:
           - "*"
+    ignore:
+      - dependency-name: "typescript"
+        versions: [">= 7.0.0"]
   - package-ecosystem: "npm"
     directory: "/nuxt-supabase"
     schedule:
@@ -267,6 +336,9 @@ updates:
       all:
         patterns:
           - "*"
+    ignore:
+      - dependency-name: "typescript"
+        versions: [">= 7.0.0"]
   - package-ecosystem: "npm"
     directory: "/nuxt-tailwind"
     schedule:
@@ -278,6 +350,9 @@ updates:
       all:
         patterns:
           - "*"
+    ignore:
+      - dependency-name: "typescript"
+        versions: [">= 7.0.0"]
   - package-ecosystem: "npm"
     directory: "/nuxt-test"
     schedule:
@@ -289,6 +364,9 @@ updates:
       all:
         patterns:
           - "*"
+    ignore:
+      - dependency-name: "typescript"
+        versions: [">= 7.0.0"]
   - package-ecosystem: "npm"
     directory: "/nuxt-time"
     schedule:
@@ -300,6 +378,9 @@ updates:
       all:
         patterns:
           - "*"
+    ignore:
+      - dependency-name: "typescript"
+        versions: [">= 7.0.0"]
   - package-ecosystem: "npm"
     directory: "/nuxt-ui"
     schedule:
@@ -311,6 +392,9 @@ updates:
       all:
         patterns:
           - "*"
+    ignore:
+      - dependency-name: "typescript"
+        versions: [">= 7.0.0"]
   - package-ecosystem: "npm"
     directory: "/nuxt-use"
     schedule:
@@ -322,6 +406,9 @@ updates:
       all:
         patterns:
           - "*"
+    ignore:
+      - dependency-name: "typescript"
+        versions: [">= 7.0.0"]
   - package-ecosystem: "npm"
     directory: "/nuxt-utils"
     schedule:
@@ -333,6 +420,9 @@ updates:
       all:
         patterns:
           - "*"
+    ignore:
+      - dependency-name: "typescript"
+        versions: [">= 7.0.0"]
   - package-ecosystem: "npm"
     directory: "/nuxt-valibot"
     schedule:
@@ -344,6 +434,9 @@ updates:
       all:
         patterns:
           - "*"
+    ignore:
+      - dependency-name: "typescript"
+        versions: [">= 7.0.0"]
   - package-ecosystem: "npm"
     directory: "/nuxt-vueform"
     schedule:
@@ -355,6 +448,9 @@ updates:
       all:
         patterns:
           - "*"
+    ignore:
+      - dependency-name: "typescript"
+        versions: [">= 7.0.0"]
   - package-ecosystem: "npm"
     directory: "/nuxt-zod"
     schedule:
@@ -366,3 +462,6 @@ updates:
       all:
         patterns:
           - "*"
+    ignore:
+      - dependency-name: "typescript"
+        versions: [">= 7.0.0"]
