@@ -1,7 +1,6 @@
 shamefullyHoist: true
 allowBuilds:
   'unrs-resolver': true
-  '@parcel/watcher': false
   'esbuild': false
   'vue-demi': true
 

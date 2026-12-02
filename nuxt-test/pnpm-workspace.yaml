@@ -1,7 +1,6 @@
 shamefullyHoist: true
 allowBuilds:
   'unrs-resolver': true
-  '@parcel/watcher': false
   'esbuild': false
 minimumReleaseAgeExclude:
   - playwright-core@1.65.2
