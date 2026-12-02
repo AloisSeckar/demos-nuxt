@@ -14,7 +14,7 @@
     "@vueuse/core": "15.1.0",
     "@vueuse/nuxt": "15.1.0",
     "nuxt": "4.7.1",
-    "typescript": "6.0.3",
+    "typescript": "7.0.2",
     "vue": "3.5.46"
   },
   "packageManager": "pnpm@12.26.0"
