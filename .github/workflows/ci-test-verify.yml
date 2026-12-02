@@ -25,7 +25,8 @@ jobs:
     runs-on: ubuntu-latest
     container:
       # must match `playwright` dependency version
-      image: mcr.microsoft.com/playwright:v1.64.0-jammy
+      # current: v1.65.1-jammy
+      image: mcr.microsoft.com/playwright@sha256:b0ee5ce5e14ac42c394c0564a0a30adbda052153c611561bb2d31263593d6dd8
     defaults:
       run:
         working-directory: test-app
