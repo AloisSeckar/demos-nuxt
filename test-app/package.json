@@ -4,7 +4,7 @@
   "name": "nuxt-demos-test-app",
   "version": "1.0.0",
   "dependencies": {
-    "nuxt-spec": "0.4.1"
+    "nuxt-spec": "0.4.2"
   },
   "scripts": {
     "dev": "nuxt dev",
@@ -13,5 +13,5 @@
     "test-c": "vitest run --coverage",
     "test-i": "vitest"
   },
-  "packageManager": "pnpm@12.18.0"
+  "packageManager": "pnpm@12.26.0"
 }
