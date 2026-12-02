@@ -10,7 +10,7 @@
     "start": "nuxt preview"
   },
   "dependencies": {
-    "@nuxt/content": "2.13.4",
+    "@nuxt/content": "3.17.0",
     "@nuxt/eslint": "1.17.0",
     "nuxt": "4.7.1",
     "typescript": "6.0.3",
