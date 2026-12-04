@@ -4,7 +4,7 @@
   "name": "nuxt-demos-test-app",
   "version": "1.0.0",
   "dependencies": {
-    "nuxt-spec": "0.4.2"
+    "nuxt-spec": "0.4.3"
   },
   "scripts": {
     "dev": "nuxt dev",

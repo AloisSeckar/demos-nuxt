@@ -14,3 +14,7 @@ allowBuilds:
   # optimization for CLI usage of 'esbuild'
   # disabled because its runtime resolves native binaries itself
   'esbuild': false
+
+# build 2026-12-04
+minimumReleaseAgeExclude:
+  - nuxt-spec@0.4.3
