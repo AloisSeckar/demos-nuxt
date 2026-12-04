@@ -1,17 +1,15 @@
 // import the stuff you want to use from 3rd party package
-import { api, component } from 'v-viewer'
-// also import related CSS style
-import 'viewerjs/dist/viewer.css'
+// it is also possible to load assets etc.
+import { Viewer, useViewer } from 'v-viewer'
 
 // https://nuxt.com/docs/4.x/directory-structure/app/plugins
 export default defineNuxtPlugin((nuxtApp) => {
   // `nuxtApp` is Nuxt application context that can automatically be passed into plugin's callback
   // `vueApp` exposes the underlying Vue 3 application context
-  const app = nuxtApp.vueApp
 
-  // method `.component()` can be used for global component registration
-  app.component('VueViewer', component)
+  // method `vueApp.component()` can be used for global component registration
+  nuxtApp.vueApp.component('VueViewer', Viewer)
 
-  // method `.directive()` can be used for global function registration
-  app.directive('viewerApi', api)
+  // `provide()` exposes the composable as `useNuxtApp().$useViewer`
+  nuxtApp.provide('useViewer', useViewer)
 })
