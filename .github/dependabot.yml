@@ -73,6 +73,8 @@ updates:
     ignore:
       - dependency-name: "typescript"
         versions: [">= 7.0.0"]
+      - dependency-name: "@nuxt/content"
+        versions: [">= 3.0.0"]
   - package-ecosystem: "npm"
     directory: "/nuxt-content3"
     schedule:
