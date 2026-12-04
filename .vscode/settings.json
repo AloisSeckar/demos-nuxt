@@ -19,5 +19,11 @@
     "git stash pop": true,
     "git stash drop": false,
     "git stash clear": false
+  },
+  // allow both "title" metadata + H1 `#` header in nuxt-content3 demo
+  "markdownlint.config": {
+    "MD025": {
+      "front_matter_title": ""
+    }
   }
 }

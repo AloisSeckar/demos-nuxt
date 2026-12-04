@@ -1,3 +1,9 @@
+---
+title: 'Second page'
+description: 'Another Markdown page with Lorem Ipsum text and frontmatter metadata'
+date: '2026-02-22'
+---
+
 # SECOND
 
 This is _italic text_

@@ -1,9 +1,13 @@
 <template>
-  <div>
-    <ContentRenderer
-      v-if="page"
-      :value="page"
-    />
+  <div v-if="page">
+    <h2>Metadata loaded from .md sources</h2>
+    <p>
+      <strong>Title:</strong> {{ page.title }}<br>
+      <strong>Description:</strong> {{ page.description }}<br>
+      <strong>Date:</strong> {{ page.date }}
+    </p>
+    <hr>
+    <ContentRenderer :value="page" />
   </div>
 </template>
 

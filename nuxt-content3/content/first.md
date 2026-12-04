@@ -1,3 +1,9 @@
+---
+title: 'First page'
+description: 'Example page rendered from a Markdown file with frontmatter metadata'
+date: '2026-01-11'
+---
+
 # FIRST
 
 This is rendered from `.md` source file
