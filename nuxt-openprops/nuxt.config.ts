@@ -11,7 +11,7 @@ export default defineNuxtConfig({
 
   // Nuxt packages compatibility
   // https://nitro.build/deploy#compatibility-date
-  compatibilityDate: '2026-01-31',
+  compatibilityDate: '2026-12-01',
 
   // this is required to make Open Props working in Nuxt
   // it is not possible to automatically evaluate CSS variables in Vue SFC <style> section

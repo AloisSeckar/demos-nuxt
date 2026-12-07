@@ -16,7 +16,7 @@ export default defineNuxtConfig({
 
   // Nuxt packages compatibility
   // https://nitro.build/deploy#compatibility-date
-  compatibilityDate: '2026-01-31',
+  compatibilityDate: '2026-12-01',
 
   // this is required to surpress sass deprecation warnings
   // bootstrap scss file appears invalid to the recent sass compiler

@@ -17,7 +17,7 @@ export default defineNuxtConfig({
 
   // Nuxt packages compatibility
   // https://nitro.build/deploy#compatibility-date
-  compatibilityDate: '2026-01-31',
+  compatibilityDate: '2026-12-01',
 
   // integration via a dedicated Vite plugin
   vite: {

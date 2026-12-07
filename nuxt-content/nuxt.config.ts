@@ -10,7 +10,7 @@ export default defineNuxtConfig({
   ],
 
   // https://nitro.build/deploy#compatibility-date
-  compatibilityDate: '2026-01-31',
+  compatibilityDate: '2026-12-01',
 
   // use ESlint also for code formatting (instead of Prettier)
   eslint: {
