@@ -11,11 +11,11 @@
   },
   "dependencies": {
     "@nuxt/eslint": "1.17.0",
-    "devextreme": "26.1.6",
-    "devextreme-vue": "26.1.6",
+    "devextreme": "26.2.3",
+    "devextreme-vue": "26.2.3",
     "nuxt": "4.7.1",
     "typescript": "6.0.3",
-    "vue": "3.5.46"
+    "vue": "3.5.48"
   },
   "packageManager": "pnpm@12.26.0"
 }
