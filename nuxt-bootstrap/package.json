@@ -14,9 +14,9 @@
     "@types/bootstrap": "5.2.11",
     "bootstrap": "5.3.9",
     "nuxt": "4.7.1",
-    "sass": "1.108.2",
+    "sass": "2.3.0",
     "typescript": "6.0.3",
-    "vue": "3.5.46"
+    "vue": "3.5.48"
   },
   "packageManager": "pnpm@12.26.0"
 }
